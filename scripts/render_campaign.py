@@ -256,7 +256,14 @@ def draw_footer(canvas: Image.Image, mode: str, manifest: dict) -> None:
 
 def save_png(image: Image.Image, destination: Path) -> None:
     destination.parent.mkdir(parents=True, exist_ok=True)
-    image.convert("RGB").save(destination, format="PNG", optimize=True, compress_level=9)
+    temporary = destination.with_suffix(destination.suffix + ".tmp")
+    indexed = image.convert("RGB").quantize(
+        colors=256,
+        method=Image.Quantize.MEDIANCUT,
+        dither=Image.Dither.FLOYDSTEINBERG,
+    )
+    indexed.save(temporary, format="PNG", optimize=True, compress_level=9)
+    temporary.replace(destination)
 
 
 def render_comic(comic: dict, mode: str, manifest: dict) -> Path:
@@ -357,4 +364,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
