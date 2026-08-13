@@ -1,0 +1,218 @@
+{
+  "campaign": {
+    "name": "Coach Dinosaur Ten-Comic Campaign",
+    "audience": "Children ages 7–11 and their parents",
+    "content_snapshot_date": "2026-08-13",
+    "canvas": [1080, 1350],
+    "art_grid": "2x2"
+  },
+  "global_copy": {
+    "prelaunch_footer": "COMING SOON TO GOOGLE PLAY — Parents: follow Coach Dinosaur for launch updates.",
+    "playstore_trial": "One-time 7-day Gold trial for eligible verified accounts.",
+    "disclosure": "Android only; feature access varies by plan; online features require sign-in and connection.",
+    "inventory_snapshot_label": "CONTENT SNAPSHOT • 13 AUG 2026",
+    "feature_preview_label": "FEATURE PREVIEW"
+  },
+  "palette": {
+    "ink": "#061729",
+    "navy": "#0B2239",
+    "navy_light": "#123451",
+    "mint": "#72E6C3",
+    "teal": "#25B7A6",
+    "amber": "#F4B94E",
+    "white": "#F8FBFC",
+    "muted": "#B9CBD8"
+  },
+  "comics": [
+    {
+      "id": "01",
+      "slug": "endgame",
+      "title": "The Escaping King",
+      "feature": "ENDGAME TRAINER",
+      "artwork": "assets/artwork/comic-01-endgame-art.png",
+      "screenshot": "assets/references/feature-01-endgame.png",
+      "dialogue": [
+        {"speaker": "Mia", "text": "I have TWO queens. This is easy!", "tail": "left"},
+        {"speaker": "Mia", "text": "Wait—why is the king still escaping?", "tail": "right"},
+        {"speaker": "Coach", "text": "Build a box. Make it smaller, one safe move at a time.", "tail": "left"},
+        {"speaker": "Mia", "text": "Checkmate! No more escape tunnel!", "tail": "right"}
+      ],
+      "proof": "31,594 ENDGAME PUZZLE ENTRIES",
+      "claim": "Practice patterns, technique, and clean finishes.",
+      "prelaunch_caption": "Two queens do not help if the king keeps slipping away. Coach Dinosaur shows Mia how to box in the king, then practice the pattern in Endgame Trainer. Coming soon to Google Play. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "playstore_caption": "Two queens do not help if the king keeps slipping away. Coach Dinosaur shows Mia how to box in the king, then practice the pattern in Endgame Trainer. Find Coach Dinosaur on Google Play. One-time 7-day Gold trial for eligible verified accounts. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "alt": "Four-panel comic: Mia shows the human Coach Dinosaur two white queens, is surprised when the king escapes, learns a glowing box technique, and celebrates checkmate. An Endgame Trainer screenshot and the 31,594-entry proof line appear below."
+    },
+    {
+      "id": "02",
+      "slug": "middlegame",
+      "title": "The Lunch Fork",
+      "feature": "MIDDLEGAME TRAINER",
+      "artwork": "assets/artwork/comic-02-middlegame-art.png",
+      "screenshot": "assets/references/feature-02-middlegame.png",
+      "dialogue": [
+        {"speaker": "Leo", "text": "Coach, I brought a fork!", "tail": "right"},
+        {"speaker": "Coach", "text": "Wrong kind, Leo. A chess fork attacks two targets.", "tail": "left"},
+        {"speaker": "Leo", "text": "My knight attacks the king AND queen!", "tail": "right"},
+        {"speaker": "Leo", "text": "Best lunch fork ever.", "tail": "right"}
+      ],
+      "proof": "31,967 MIDDLEGAME PUZZLE ENTRIES",
+      "claim": "Train tactical patterns hidden inside real positions.",
+      "prelaunch_caption": "Leo brings the wrong kind of fork to chess club. Coach Dinosaur turns the joke into a knight-fork lesson and a Middlegame Trainer practice idea. Coming soon to Google Play. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "playstore_caption": "Leo brings the wrong kind of fork to chess club. Coach Dinosaur turns the joke into a knight-fork lesson and a Middlegame Trainer practice idea. Find Coach Dinosaur on Google Play. One-time 7-day Gold trial for eligible verified accounts. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "alt": "Four-panel comic: light-skinned Leo holds a lunch fork, the human Coach Dinosaur points out a knight fork, Leo attacks a king and queen, then celebrates beside his sandwich. A Middlegame Trainer screenshot and the 31,967-entry proof line appear below."
+    },
+    {
+      "id": "03",
+      "slug": "blindfold",
+      "title": "Now You See Them",
+      "feature": "BLINDFOLD TRAINER",
+      "artwork": "assets/artwork/comic-03-blindfold-art.png",
+      "screenshot": "assets/references/feature-03-blindfold.png",
+      "dialogue": [
+        {"speaker": "Coach", "text": "Ready? Picture the board.", "tail": "left"},
+        {"speaker": "Mia", "text": "I can still see it…", "tail": "right"},
+        {"speaker": "Coach", "text": "Where is the knight?", "tail": "left"},
+        {"speaker": "Mia", "text": "Knight on f6!", "tail": "right"}
+      ],
+      "proof": "28 VISUALIZATION POSITIONS",
+      "claim": "Practice seeing the board even when the pieces disappear.",
+      "prelaunch_caption": "The pieces disappear, but Mia keeps the position in mind. Blindfold Trainer turns visualization into a step-by-step challenge. Coming soon to Google Play. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "playstore_caption": "The pieces disappear, but Mia keeps the position in mind. Blindfold Trainer turns visualization into a step-by-step challenge. Find Coach Dinosaur on Google Play. One-time 7-day Gold trial for eligible verified accounts. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "alt": "Four-panel comic: the human Coach Dinosaur starts a memory challenge, chess pieces fade away, Mia imagines a glowing knight, then points to its square and says Knight on f6. A Blindfold Trainer screenshot and 28-position proof line appear below."
+    },
+    {
+      "id": "04",
+      "slug": "opening",
+      "title": "Opening Panic",
+      "feature": "OPENING TRAINER",
+      "artwork": "assets/artwork/comic-04-opening-art.png",
+      "screenshot": "assets/references/feature-04-opening.png",
+      "dialogue": [
+        {"speaker": "Leo", "text": "e4… e5… Nf3. I know this!", "tail": "right"},
+        {"speaker": "Leo", "text": "Then what?", "tail": "right"},
+        {"speaker": "Coach", "text": "Practice a little deeper each round.", "tail": "left"},
+        {"speaker": "Leo", "text": "Now the next move feels familiar!", "tail": "right"}
+      ],
+      "proof": "146 FAMILIES • 3,663 LINES",
+      "claim": "Build a repertoire through progressive practice.",
+      "prelaunch_caption": "Leo knows three opening moves and then freezes. Coach Dinosaur introduces progressive repertoire practice: learn a little deeper each round. Coming soon to Google Play. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "playstore_caption": "Leo knows three opening moves and then freezes. Coach Dinosaur introduces progressive repertoire practice: learn a little deeper each round. Find Coach Dinosaur on Google Play. One-time 7-day Gold trial for eligible verified accounts. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "alt": "Four-panel comic: light-skinned Leo plays familiar opening moves, freezes in a developed position, studies three progressively deeper board snapshots with the human Coach Dinosaur, and confidently finds the next move. Opening Trainer proof shows 146 families and 3,663 lines."
+    },
+    {
+      "id": "05",
+      "slug": "endgame-lessons",
+      "title": "The Talking Rook",
+      "feature": "ENDGAME LESSONS",
+      "artwork": "assets/artwork/comic-05-endgame-lessons-art.png",
+      "screenshot": "assets/references/feature-05-lessons.png",
+      "dialogue": [
+        {"speaker": "Mia", "text": "This rook ending looks confusing.", "tail": "left"},
+        {"speaker": "Coach", "text": "Listen, watch, then try it yourself.", "tail": "right"},
+        {"speaker": "Rook", "text": "Cut off the king!", "tail": "left"},
+        {"speaker": "Mia", "text": "I heard it, saw it, and did it!", "tail": "left"}
+      ],
+      "proof": "75 LESSONS • 75 MATCHING AUDIO FILES",
+      "claim": "Pair written instruction, board examples, and audio.",
+      "prelaunch_caption": "A friendly rook helps Mia remember the key idea: cut off the king. Endgame Lessons combine written instruction, board examples, and matching audio. Coming soon to Google Play. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "playstore_caption": "A friendly rook helps Mia remember the key idea: cut off the king. Endgame Lessons combine written instruction, board examples, and matching audio. Find Coach Dinosaur on Google Play. One-time 7-day Gold trial for eligible verified accounts. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "alt": "Four-panel comic: Mia studies a rook ending with the human Coach Dinosaur, listens to a lesson, watches a friendly glowing rook demonstrate a barrier, and successfully cuts off the king. Proof shows 75 lessons with 75 matching audio files."
+    },
+    {
+      "id": "06",
+      "slug": "master-board",
+      "title": "Square Detective",
+      "feature": "MASTER THE BOARD",
+      "artwork": "assets/artwork/comic-06-master-board-art.png",
+      "screenshot": "assets/references/feature-06-master-board.png",
+      "dialogue": [
+        {"speaker": "Coach", "text": "Find e4.", "tail": "left"},
+        {"speaker": "Leo", "text": "Is it near the snack table?", "tail": "right"},
+        {"speaker": "Coach", "text": "Files are letters. Ranks are numbers.", "tail": "left"},
+        {"speaker": "Leo", "text": "E-file, fourth rank—e4!", "tail": "right"}
+      ],
+      "proof": "MASTER THE BOARD • COORDINATE PRACTICE",
+      "claim": "Learn to name squares without guessing.",
+      "prelaunch_caption": "Leo searches for e4 in all the wrong places. Coach Dinosaur makes coordinates simple: files are letters, ranks are numbers. Coming soon to Google Play. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "playstore_caption": "Leo searches for e4 in all the wrong places. Coach Dinosaur makes coordinates simple: files are letters, ranks are numbers. Find Coach Dinosaur on Google Play. One-time 7-day Gold trial for eligible verified accounts. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "alt": "Four-panel comic: the human Coach Dinosaur asks for a square, light-skinned Leo searches near snacks with a magnifying glass, learns intersecting file and rank lines, then points to e4. A Master the Board screenshot appears below."
+    },
+    {
+      "id": "07",
+      "slug": "board-analysis",
+      "title": "The Genius Trap",
+      "feature": "SET UP BOARD • GAME ANALYSIS",
+      "artwork": "assets/artwork/comic-07-board-analysis-art.png",
+      "screenshot": "assets/references/feature-07-board-analysis.png",
+      "dialogue": [
+        {"speaker": "Mia", "text": "I found a genius trap!", "tail": "left"},
+        {"speaker": "Coach", "text": "Let’s set it up and test the reply.", "tail": "right"},
+        {"speaker": "Mia", "text": "Oh. That move takes my queen.", "tail": "left"},
+        {"speaker": "Coach", "text": "Better to find the flaw before game day.", "tail": "right"}
+      ],
+      "proof": "SET UP BOARD • GAME ANALYSIS",
+      "claim": "Test ideas on a digital board before trusting them.",
+      "prelaunch_caption": "Mia's brilliant trap has one expensive problem. Setting up the position and testing the best reply finds the flaw before game day. Coming soon to Google Play. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "playstore_caption": "Mia's brilliant trap has one expensive problem. Setting up the position and testing the best reply finds the flaw before game day. Find Coach Dinosaur on Google Play. One-time 7-day Gold trial for eligible verified accounts. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "alt": "Four-panel comic: Mia proudly presents a trap, the human Coach Dinosaur recreates it on a tablet, a black piece attacks her queen, and Mia records the lesson before resetting the board. A Set Up Board and Game Analysis screenshot appears below."
+    },
+    {
+      "id": "08",
+      "slug": "endgame-weakness",
+      "title": "The Mystery Mistake",
+      "feature": "FIND MY ENDGAME WEAKNESS",
+      "artwork": "assets/artwork/comic-08-endgame-weakness-art.png",
+      "screenshot": "assets/references/feature-08-weakness.png",
+      "dialogue": [
+        {"speaker": "Leo", "text": "Why do my rook endings keep going wrong?", "tail": "left"},
+        {"speaker": "Coach", "text": "Let’s import one game.", "tail": "left"},
+        {"speaker": "Leo", "text": "This mistake happened again.", "tail": "left"},
+        {"speaker": "Leo", "text": "Now I know what to train!", "tail": "left"}
+      ],
+      "proof": "FIND MY ENDGAME WEAKNESS • PGN REVIEW",
+      "claim": "Use game review to spot recurring endgame themes.",
+      "prelaunch_caption": "One imported game helps Leo notice a familiar rook-ending pattern. He now has a specific theme to practice instead of guessing. Coming soon to Google Play. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "playstore_caption": "One imported game helps Leo notice a familiar rook-ending pattern. He now has a specific theme to practice instead of guessing. Find Coach Dinosaur on Google Play. One-time 7-day Gold trial for eligible verified accounts. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "alt": "Four-panel comic: light-skinned Leo looks frustrated in a rook ending, the human Coach Dinosaur imports a chess-game document, repeated rook themes are highlighted on a tablet, and Leo practices the correction. A weakness-review screenshot appears below."
+    },
+    {
+      "id": "09",
+      "slug": "assessment-progress",
+      "title": "The Level-Up Meter",
+      "feature": "ASSESSMENT • PROGRESS",
+      "artwork": "assets/artwork/comic-09-assessment-progress-art.png",
+      "screenshot": "assets/references/feature-09-assessment.png",
+      "dialogue": [
+        {"speaker": "Mia", "text": "Am I actually improving?", "tail": "right"},
+        {"speaker": "Coach", "text": "Check more than wins.", "tail": "left"},
+        {"speaker": "Coach", "text": "Assessment. Training ELO. Streak. Solved.", "tail": "left"},
+        {"speaker": "Mia", "text": "My progress has a scoreboard!", "tail": "right"}
+      ],
+      "proof": "ASSESSMENT • TRAINING ELO • STREAK • SOLVED",
+      "claim": "See several in-app training signals in one place.",
+      "prelaunch_caption": "Mia learns that progress is bigger than a win-loss result. Assessment, in-app training ELO, streaks, and solved counts provide several training signals. Coming soon to Google Play. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "playstore_caption": "Mia learns that progress is bigger than a win-loss result. Assessment, in-app training ELO, streaks, and solved counts provide several training signals. Find Coach Dinosaur on Google Play. One-time 7-day Gold trial for eligible verified accounts. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "alt": "Four-panel comic: Mia wonders about improvement, completes an assessment beside the human Coach Dinosaur, views icon-based training meters, and celebrates with a fist bump. An Assessment and Progress screenshot appears below; ELO is identified as in-app training ELO."
+    },
+    {
+      "id": "10",
+      "slug": "tournament-community",
+      "title": "Train, Then Play",
+      "feature": "TOURNAMENT • COMMUNITY",
+      "artwork": "assets/artwork/comic-10-tournament-community-art.png",
+      "screenshot": "assets/references/feature-10-community.png",
+      "dialogue": [
+        {"speaker": "Coach", "text": "Train the pattern.", "tail": "left"},
+        {"speaker": "Coach", "text": "Review the lesson.", "tail": "left"},
+        {"speaker": "Leo", "text": "Ready to play?", "tail": "right"},
+        {"speaker": "Mia", "text": "Train first. Then compete with confidence!", "tail": "left"}
+      ],
+      "proof": "TOURNAMENT • COMMUNITY • CONNECTED PLAY",
+      "claim": "Move from structured practice to connected competition.",
+      "prelaunch_caption": "Mia and Leo train a pattern, review the lesson, and then move into connected play with more confidence. Coming soon to Google Play. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "playstore_caption": "Mia and Leo train a pattern, review the lesson, and then move into connected play with more confidence. Find Coach Dinosaur on Google Play. One-time 7-day Gold trial for eligible verified accounts. Android only; feature access varies by plan; online features require sign-in and connection.",
+      "alt": "Four-panel comic: the human Coach Dinosaur guides Mia and light-skinned Leo through pattern training and lesson review, the children prepare on separate devices, and then join friendly connected competition. A Tournament and Community screenshot appears below."
+    }
+  ]
+}
