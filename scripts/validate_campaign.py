@@ -91,6 +91,13 @@ def main() -> None:
         if not required.exists():
             errors.append(f"Missing required file: {required.relative_to(ROOT)}")
 
+    badge_path = ROOT / "assets" / "brand" / "google-play-badge-en.png"
+    if badge_path.exists():
+        with Image.open(badge_path) as badge:
+            badge.load()
+            if badge.mode != "RGBA" or badge.getextrema()[3][0] != 0:
+                errors.append("Google Play badge must retain transparent pixels")
+
     for path in ROOT.rglob("*"):
         if ".git" in path.parts or not path.is_file():
             continue
@@ -119,4 +126,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

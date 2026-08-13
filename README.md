@@ -19,6 +19,8 @@ Final files use stable names such as:
 
 The complete naming map and exact copy live in [`campaign/manifest.json`](campaign/manifest.json).
 
+The human Coach Dinosaur identity is anchored to `assets/references/coach-dinosaur-human.png`; the green dinosaur/king image is the app mark, not the coach character. Source artwork is normalized to a 1000 × 1000 indexed PNG and final campaign files remain full 1080 × 1350 PNGs.
+
 ## Reproduce
 
 ```bash
@@ -55,4 +57,3 @@ This repository intentionally excludes videos, audio, `node_modules`, private ap
 ## Brand and licensing
 
 Inter is included under the SIL Open Font License in `licenses/Inter-LICENSE.txt`. The Google Play badge and Coach Dinosaur brand assets are not covered by the font license; use them only for this campaign and in accordance with the applicable Google Play brand guidance. See [`LICENSES.md`](LICENSES.md).
-
