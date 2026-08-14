@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "checks": {
+    "clean_and_debug_are_1600x1200": true,
+    "exactly_81_unique_grid_intersections": true,
+    "exactly_64_unique_square_names": true,
+    "exactly_64_unique_centers": true,
+    "all_centers_are_inside_their_squares": true,
+    "all_polygons_have_consistent_positive_screen_winding": true,
+    "squares_partition_playable_quad": true,
+    "interior_and_boundary_edges_are_shared_correctly": true,
+    "32_dark_and_32_light": true,
+    "corner_color_contract": true,
+    "bottom_files_are_a_through_h": true,
+    "left_ranks_are_1_through_8": true,
+    "square_centers_are_well_separated": true
+  },
+  "metrics": {
+    "square_count": 64,
+    "grid_intersection_count": 81,
+    "minimum_center_distance_px": 63.112,
+    "playable_area_px2": 814000.0,
+    "sum_of_square_areas_px2": 813999.944
+  },
+  "files": {
+    "clean": {
+      "path": "assets/board/coach-dinosaur-empty-board-3d.png",
+      "sha256": "094e851c0d4e56a6c0b05dd8113b6d03f59f5bad736ce533082a0e1f0a70d6e5"
+    },
+    "debug": {
+      "path": "assets/board/coach-dinosaur-empty-board-3d-debug.png",
+      "sha256": "e1833164852ec036190d19ae31ec5b215013a82571007e3f67964bcf65c7dfc9"
+    },
+    "geometry": {
+      "path": "assets/board/board-geometry.json",
+      "sha256": "da84e783f7ccac1c705e92f2a9b30e7cf2a1b0adaec4ce657844b0f337e186c4"
+    }
+  },
+  "comic_rendered": false,
+  "piece_count": 0
+}
